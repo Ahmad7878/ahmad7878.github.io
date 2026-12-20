@@ -1,5 +1,5 @@
 var typed = new Typed(".cursor-text", {
-    strings: ["Containerization", "Automation", "Cloud & Infrastructure", "AI/ML Enthusiast"],
+    strings: ["Containerization", "CI/CD Automation", "Site Reliability", "Database Administration", "Cloud & Infrastructure", "AI/ML Enthusiast"],
     typeSpeed: 55,
     backSpeed: 30,
     backDelay: 1400,

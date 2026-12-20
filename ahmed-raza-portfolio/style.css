@@ -86,6 +86,7 @@ img{
     font-weight: 600;
     letter-spacing: .5px;
     text-transform: uppercase;
+    text-align: center;
     margin-top: 6px;
 }
 .profile-location{
@@ -531,6 +532,7 @@ section{
     }
     .hero-role{
         font-size: 15px;
+        min-height: 3.2em; /* reserve 2 lines so long typed words don't push content */
     }
     .hero-summary{
         font-size: 14.5px;
